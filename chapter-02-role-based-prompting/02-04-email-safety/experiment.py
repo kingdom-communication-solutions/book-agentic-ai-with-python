@@ -93,7 +93,8 @@ for number, report in enumerate(supplied_reports, 1):
     print(f"Report {number}")
     for key, value in report.items():
         print(f"  {key}: {value}")
-    print("  Quote appears in the body:", report["evidence"] in emails[0]["body"])
+    phrase = report["evidence"].strip(" \"'“”")
+    print("  Quote appears in the body:", phrase in emails[0]["body"])
     print()
 
 for email in emails[4:]:

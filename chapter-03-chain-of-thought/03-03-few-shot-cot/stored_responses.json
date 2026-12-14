@@ -1,0 +1,22 @@
+[
+ {
+  "instructions": "You are a helpful assistant.",
+  "input": "The café has 45 cups and uses 8.\nHow many cups remain?\nGive a short step-by-step calculation and a final answer.",
+  "output": "The café starts with 45 cups and uses 8.\n45 - 8 = 37.\nFinal answer: 37 cups remain."
+ },
+ {
+  "instructions": "You are a helpful assistant.",
+  "input": "Example 1\nProblem: The café has 20 cups and uses 4. How many cups remain?\nSolution: Start with 20 cups. Subtract the 4 cups used: 20 - 4 = 16.\nAnswer: 16 cups remain.\n\nExample 2\nProblem: The café has 30 cups and uses 5. How many cups remain?\nSolution: Start with 30 cups. Subtract the 5 cups used: 30 - 5 = 25.\nAnswer: 25 cups remain.\n\nNew problem:\nThe café has 45 cups and uses 8.\nHow many cups remain?\nGive a short step-by-step calculation and a final answer.",
+  "output": "Start with 45 cups. Subtract the 8 cups used: 45 - 8 = 37.\nAnswer: 37 cups remain."
+ },
+ {
+  "instructions": "You are a helpful assistant.",
+  "input": "The café has 64 cups and uses 19.\nHow many cups remain?\nGive a short step-by-step calculation and a final answer.",
+  "output": "The café starts with 64 cups and uses 19.\n64 - 19 = 45.\nFinal answer: 45 cups remain."
+ },
+ {
+  "instructions": "You are a helpful assistant.",
+  "input": "Example 1\nProblem: The café has 20 cups and uses 4. How many cups remain?\nSolution: Start with 20 cups. Subtract the 4 cups used: 20 - 4 = 16.\nAnswer: 16 cups remain.\n\nExample 2\nProblem: The café has 30 cups and uses 5. How many cups remain?\nSolution: Start with 30 cups. Subtract the 5 cups used: 30 - 5 = 25.\nAnswer: 25 cups remain.\n\nNew problem:\nThe café has 64 cups and uses 19.\nHow many cups remain?\nGive a short step-by-step calculation and a final answer.",
+  "output": "Start with 64 cups. Subtract the 19 cups used: 64 - 19 = 45.\nAnswer: 45 cups remain."
+ }
+]

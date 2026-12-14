@@ -1,6 +1,6 @@
 # Activities in this package
 
-Package version 0.5.0 (teaching edition, Chapters 1–2).
+Package version 0.7.0 (teaching edition, Chapters 1–4).
 
 ## Chapter 1 — Foundations of Agentic AI and Prompting with Python
 
@@ -21,4 +21,18 @@ Package version 0.5.0 (teaching edition, Chapters 1–2).
 - **2.3.7** — [Traces](chapter-02-role-based-prompting/02-03-evaluation/06-traces/06-traces.ipynb)
 - **2.4** — [Project: email safety assistant](chapter-02-role-based-prompting/02-04-email-safety/email-safety.ipynb) · [worked solution](chapter-02-role-based-prompting/02-04-email-safety-walkthrough/email-safety-walkthrough.ipynb)
 
-Activities for Chapters 3–7 of the teaching edition will be added chapter by chapter.
+## Chapter 3 — Chain-of-Thought Prompting
+
+- **3.2** — [Zero-shot CoT](chapter-03-chain-of-thought/03-02-zero-shot-cot/03-02-zero-shot-cot.ipynb)
+- **3.3** — [Few-shot CoT](chapter-03-chain-of-thought/03-03-few-shot-cot/03-03-few-shot-cot.ipynb)
+- **3.3.4** — [Guided practice: conference travel budget](chapter-03-chain-of-thought/03-03-conference-budget/03-03-conference-budget.ipynb)
+- **3.4** — [Project: Campus Café Detective](chapter-03-chain-of-thought/03-04-cafe-detective/cafe-detective.ipynb) · [worked solution](chapter-03-chain-of-thought/03-04-cafe-detective-walkthrough/cafe-detective-walkthrough.ipynb)
+
+## Chapter 4 — ReAct, Tools and Retrieval-Augmented Generation
+
+- **4.2** — [Tools and tool interaction](chapter-04-react-tools-rag/04-02-tool-interaction/04-02-tool-interaction.ipynb)
+- **4.3** — [Retrieval-augmented generation](chapter-04-react-tools-rag/04-03-rag/04-03-rag.ipynb)
+- **4.4** — [ReAct agent with retrieval](chapter-04-react-tools-rag/04-04-cafe-agent/04-04-cafe-agent.ipynb)
+- **4.5** — [Project: city visit](chapter-04-react-tools-rag/04-05-city-visit/city-visit.ipynb) · [worked solution](chapter-04-react-tools-rag/04-05-city-visit-walkthrough/city-visit-walkthrough.ipynb)
+
+Activities for Chapters 5–7 of the teaching edition will be added chapter by chapter.

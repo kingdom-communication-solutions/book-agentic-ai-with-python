@@ -1,0 +1,42 @@
+[
+ {
+  "instructions": "You answer questions from café staff using only the supplied sources. Cite the source ID in square brackets after each claim, for example [H01]. If the sources do not answer the question, say so and do not guess.",
+  "input": "Sources: [H03] Student discount: Students with a valid student card receive 10 percent off hot drinks. The student discount cannot be combined with a weekly promotion; the larger discount applies. [H02] Weekly promotions: Promotion rule: each week one product is discounted by 20 percent on Wednesdays. A promotion discount must never exceed 20 percent. Promotions are announced on the notice board the week before. Question: Can a student discount be combined with a promotion?",
+  "output_items": [
+   {
+    "type": "message",
+    "text": "No. The student discount cannot be combined with a weekly promotion; the larger discount applies [H03]."
+   }
+  ]
+ },
+ {
+  "instructions": "You answer questions from café staff using only the supplied sources. Cite the source ID in square brackets after each claim, for example [H01]. If the sources do not answer the question, say so and do not guess.",
+  "input": "Sources: [H04] Unsold food: Sandwiches and lunch meals that are unsold at closing time are recorded as waste and offered to the campus food-sharing fridge the same evening. They are never sold the next day. Question: What happens to unsold sandwiches?",
+  "output_items": [
+   {
+    "type": "message",
+    "text": "Unsold sandwiches and lunch meals are recorded as waste and offered to the campus food-sharing fridge the same evening; they are never sold the next day [H04]."
+   }
+  ]
+ },
+ {
+  "instructions": "You answer questions from café staff using only the supplied sources. Cite the source ID in square brackets after each claim, for example [H01]. If the sources do not answer the question, say so and do not guess.",
+  "input": "Sources: (no matching sources) Question: Do we sell gluten-free bread?",
+  "output_items": [
+   {
+    "type": "message",
+    "text": "The handbook sources do not say whether gluten-free bread is sold, so I cannot answer this question from them."
+   }
+  ]
+ },
+ {
+  "instructions": "You answer questions from café staff using only the supplied sources. Cite the source ID in square brackets after each claim, for example [H01]. If the sources do not answer the question, say so and do not guess.",
+  "input": "Sources: [H02] Weekly promotions: Promotion rule: each week one product is discounted by 20 percent on Wednesdays. A promotion discount must never exceed 20 percent. Promotions are announced on the notice board the week before. [H03] Student discount: Students with a valid student card receive 10 percent off hot drinks. The student discount cannot be combined with a weekly promotion; the larger discount applies. Question: Is there a discount if I use my own coffee mug?",
+  "output_items": [
+   {
+    "type": "message",
+    "text": "The sources describe the weekly promotion [H02] and the student discount [H03], but they do not mention a reduction for bringing your own mug."
+   }
+  ]
+ }
+]

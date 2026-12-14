@@ -1,0 +1,27 @@
+[
+ {
+  "instructions": "You are a helpful assistant.",
+  "input": "A café sold 35 sandwiches in the morning\nand 52 in the afternoon.\nHow many sandwiches were sold in total?",
+  "output": "The café sold 87 sandwiches in total."
+ },
+ {
+  "instructions": "You are a helpful assistant.",
+  "input": "A café sold 35 sandwiches in the morning\nand 52 in the afternoon.\nHow many sandwiches were sold in total?\nSolve the problem step by step and give a short calculation.",
+  "output": "Morning: 35 sandwiches. Afternoon: 52 sandwiches.\nTotal: 35 + 52 = 87.\nThe café sold 87 sandwiches in total."
+ },
+ {
+  "instructions": "You are a helpful assistant.",
+  "input": "A café sold 24 coffees at €3 each\nand 15 sandwiches at €5 each.\nWhat was the total revenue?",
+  "output": "The total revenue was €147."
+ },
+ {
+  "instructions": "You are a helpful assistant.",
+  "input": "A café sold 24 coffees at €3 each\nand 15 sandwiches at €5 each.\nWhat was the total revenue?\nSolve the problem step by step and give a short calculation.",
+  "output": "Step by step: 24 coffees and 15 sandwiches at their prices give a total revenue of €147."
+ },
+ {
+  "instructions": "You are a helpful assistant.",
+  "input": "A café sold 24 coffees at €3 each\nand 15 sandwiches at €5 each.\nWhat was the total revenue?\nCalculate the revenue for each product.\nThen calculate the total revenue.\nPresent the calculations and a short final answer in euros.",
+  "output": "Coffee revenue: 24 × €3 = €72.\nSandwich revenue: 15 × €5 = €75.\nTotal revenue: €72 + €75 = €147."
+ }
+]

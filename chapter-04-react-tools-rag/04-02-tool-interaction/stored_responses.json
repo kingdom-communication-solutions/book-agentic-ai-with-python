@@ -1,0 +1,46 @@
+[
+ {
+  "instructions": "You are a café data assistant. Use the tool to look up records. Answer only from the returned records.",
+  "input": "[{\"content\": \"Was a campus event recorded on 2026-02-11?\", \"role\": \"user\"}]",
+  "output_items": [
+   {
+    "type": "function_call",
+    "name": "get_events",
+    "arguments": "{\"date\":\"2026-02-11\"}",
+    "call_id": "call_e11"
+   }
+  ]
+ },
+ {
+  "instructions": "You are a café data assistant. Use the tool to look up records. Answer only from the returned records.",
+  "input": "[{\"content\": \"Was a campus event recorded on 2026-02-11?\", \"role\": \"user\"}, {\"arguments\": \"{\\\"date\\\":\\\"2026-02-11\\\"}\", \"call_id\": \"call_e11\", \"name\": \"get_events\", \"type\": \"function_call\"}, {\"call_id\": \"call_e11\", \"output\": \"[{\\\"date\\\": \\\"2026-02-11\\\", \\\"event_name\\\": \\\"Campus community gathering\\\", \\\"expected_attendance\\\": 200}]\", \"type\": \"function_call_output\"}]",
+  "output_items": [
+   {
+    "type": "message",
+    "text": "Yes. A campus community gathering was recorded on 2026-02-11, with an expected attendance of 200."
+   }
+  ]
+ },
+ {
+  "instructions": "You are a café data assistant. Use the tool to look up records. Answer only from the returned records.",
+  "input": "[{\"content\": \"Was a campus event recorded on 2026-02-12?\", \"role\": \"user\"}]",
+  "output_items": [
+   {
+    "type": "function_call",
+    "name": "get_events",
+    "arguments": "{\"date\":\"2026-02-12\"}",
+    "call_id": "call_e12"
+   }
+  ]
+ },
+ {
+  "instructions": "You are a café data assistant. Use the tool to look up records. Answer only from the returned records.",
+  "input": "[{\"content\": \"Was a campus event recorded on 2026-02-12?\", \"role\": \"user\"}, {\"arguments\": \"{\\\"date\\\":\\\"2026-02-12\\\"}\", \"call_id\": \"call_e12\", \"name\": \"get_events\", \"type\": \"function_call\"}, {\"call_id\": \"call_e12\", \"output\": \"[]\", \"type\": \"function_call_output\"}]",
+  "output_items": [
+   {
+    "type": "message",
+    "text": "No campus event is recorded for 2026-02-12 in the returned records. This shows only that no event was recorded, not that nothing happened on campus."
+   }
+  ]
+ }
+]

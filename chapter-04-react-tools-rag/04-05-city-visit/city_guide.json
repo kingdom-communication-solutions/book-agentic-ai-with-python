@@ -1,0 +1,8 @@
+[
+ {"id": "G01", "title": "City History Museum", "text": "Covers the city's transport and civic history. Lifts serve all floors. Allow at least 90 minutes."},
+ {"id": "G02", "title": "Riverside Art Gallery", "text": "Regional painting and sculpture. Umbrellas and large bags must be left in the free cloakroom."},
+ {"id": "G03", "title": "Heritage House", "text": "A restored merchant's house with history and art rooms. Visits are guided only. Guided visits start on the hour and last 60 minutes; the last one starts at 15:00."},
+ {"id": "G04", "title": "Sculpture Garden", "text": "An open-air art trail. The gravel paths become slippery in rain."},
+ {"id": "G05", "title": "Science Centre", "text": "Hands-on science exhibits for all ages."},
+ {"id": "G06", "title": "Old Watchtower", "text": "A medieval tower with a viewing platform. Closed for restoration in June 2026."}
+]

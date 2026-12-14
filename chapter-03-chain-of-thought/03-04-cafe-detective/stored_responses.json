@@ -1,0 +1,17 @@
+[
+ {
+  "instructions": "You are a café data analyst. Use only the supplied evidence.",
+  "input": "How do daily coffee sales differ between lecture days and other days?\n             days  total_units  mean_daily_units\nOther day      28         1097             39.18\nLecture day    62         5682             91.65\nDifference of means: 52.47 per day.\nAnswer the question briefly.",
+  "output": "Coffee sales averaged 91.65 on lecture days and 39.18 on other days. The difference was 52.47 per day."
+ },
+ {
+  "instructions": "You are a café data analyst. Use only the supplied evidence.",
+  "input": "How do daily coffee sales differ between lecture days and other days?\n             days  total_units  mean_daily_units\nOther day      28         1097             39.18\nLecture day    62         5682             91.65\nDifference of means: 52.47 per day.\nGive a short step-by-step comparison, followed by a conclusion.",
+  "output": "1. The groups have different numbers of days, so compare mean daily sales, not totals.\n2. Lecture days: 91.65; other days: 39.18 coffees per day.\n3. 91.65 - 39.18 = 52.47.\nConclusion: lecture days had higher average daily coffee sales."
+ },
+ {
+  "instructions": "You are a café data analyst. Use only the supplied evidence.",
+  "input": "How do daily coffee sales differ between lecture days and other days?\n             days  total_units  mean_daily_units\nOther day      28         1097             39.18\nLecture day    62         5682             91.65\nDifference of means: 52.47 per day.\nGive a short step-by-step comparison, followed by a conclusion. Separate the observed difference from causal claims, and state one limitation or further comparison needed.",
+  "output": "1. The groups have different numbers of days, so compare mean daily sales, not totals.\n2. Lecture days: 91.65; other days: 39.18 coffees per day.\n3. 91.65 - 39.18 = 52.47.\nConclusion: lecture days had higher average daily coffee sales.\nLimitation: these records show an association, not that lectures caused the difference. Weekends, weather, promotions or events may overlap with the groups, so similar days should be compared before proposing a cause."
+ }
+]

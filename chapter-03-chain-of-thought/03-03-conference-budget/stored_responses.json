@@ -1,0 +1,27 @@
+[
+ {
+  "instructions": "You are a conference travel budget assistant for students.\nUse only the supplied budget and expenses. Do not invent missing costs.\nReport the total expenses, the remaining amount or shortfall, and\nwhether the listed expenses are covered, in euros.",
+  "input": "Does my budget cover these conference expenses?\nAvailable budget: €500\nAccommodation: 3 nights at €80 per night\nTransport: €60\nRegistration: €120\nMeals: 3 days at €20 per day",
+  "output": "Total expenses: €480. The budget is sufficient; €20 remains."
+ },
+ {
+  "instructions": "You are a conference travel budget assistant for students.\nUse only the supplied budget and expenses. Do not invent missing costs.\nReport the total expenses, the remaining amount or shortfall, and\nwhether the listed expenses are covered, in euros.\n\nCalculate each expense separately. Add the expenses.\nCompare the total with the available budget.\nShow concise calculations.",
+  "input": "Does my budget cover these conference expenses?\nAvailable budget: €500\nAccommodation: 3 nights at €80 per night\nTransport: €60\nRegistration: €120\nMeals: 3 days at €20 per day",
+  "output": "Accommodation: 3 × 80 = €240. Meals: 3 × 20 = €60.\nTotal: 240 + 60 + 120 + 60 = €480.\nRemaining: 500 - 480 = €20. The listed expenses are covered."
+ },
+ {
+  "instructions": "You are a conference travel budget assistant for students.\nUse only the supplied budget and expenses. Do not invent missing costs.\nReport the total expenses, the remaining amount or shortfall, and\nwhether the listed expenses are covered, in euros.\n\nCalculate each expense separately. Add the expenses.\nCompare the total with the available budget.\nShow concise calculations.\n\nExample 1\nProblem: Budget €400; 2 nights at €70; transport €50;\nregistration €100; meals for 2 days at €15 per day.\nSolution: Accommodation = 2 * 70 = €140. Meals = 2 * 15 = €30.\nTotal = 140 + 50 + 100 + 30 = €320. Remaining = 400 - 320 = €80.\nAnswer: Covered; €80 remains.\n\nExample 2\nProblem: Budget €300; 2 nights at €90; transport €70;\nregistration €80; meals for 2 days at €20 per day.\nSolution: Accommodation = 2 * 90 = €180. Meals = 2 * 20 = €40.\nTotal = 180 + 70 + 80 + 40 = €370. Shortfall = 370 - 300 = €70.\nAnswer: Not covered; an additional €70 is needed.",
+  "input": "Does my budget cover these conference expenses?\nAvailable budget: €500\nAccommodation: 3 nights at €80 per night\nTransport: €60\nRegistration: €120\nMeals: 3 days at €20 per day",
+  "output": "Accommodation = 3 * 80 = €240. Meals = 3 * 20 = €60.\nTotal = 240 + 60 + 120 + 60 = €480. Remaining = 500 - 480 = €20.\nAnswer: Covered; €20 remains."
+ },
+ {
+  "instructions": "You are a conference travel budget assistant for students.\nUse only the supplied budget and expenses. Do not invent missing costs.\nReport the total expenses, the remaining amount or shortfall, and\nwhether the listed expenses are covered, in euros.\n\nCalculate each expense separately. Add the expenses.\nCompare the total with the available budget.\nShow concise calculations.",
+  "input": "Does my budget cover these conference expenses?\nAvailable budget: €480\nAccommodation: 3 nights at €80 per night\nTransport: €60\nRegistration: €120\nMeals: 3 days at €20 per day",
+  "output": "Accommodation: 3 × 80 = €240. Meals: 3 × 20 = €60.\nTotal: €480. Balance: 480 - 480 = €0.\nThe budget is not sufficient, because nothing remains."
+ },
+ {
+  "instructions": "You are a conference travel budget assistant for students.\nUse only the supplied budget and expenses. Do not invent missing costs.\nReport the total expenses, the remaining amount or shortfall, and\nwhether the listed expenses are covered, in euros.\n\nCalculate each expense separately. Add the expenses.\nCompare the total with the available budget.\nShow concise calculations.\n\nIf the total is less than or equal to the budget,\nthe listed expenses are covered.\nIf the total exceeds the budget, report the shortfall.",
+  "input": "Does my budget cover these conference expenses?\nAvailable budget: €480\nAccommodation: 3 nights at €80 per night\nTransport: €60\nRegistration: €120\nMeals: 3 days at €20 per day",
+  "output": "Accommodation: 3 × 80 = €240. Meals: 3 × 20 = €60.\nTotal: €480, which is equal to the budget of €480.\nThe listed expenses are covered; €0 remains."
+ }
+]

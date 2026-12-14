@@ -1,0 +1,10 @@
+[
+ {"id": "H01", "title": "Opening hours", "text": "During teaching weeks the café opens from 08:00 to 18:00 on weekdays and from 10:00 to 15:00 on Saturdays. On public holidays and Sundays it opens from 10:00 to 15:00."},
+ {"id": "H02", "title": "Weekly promotions", "text": "Promotion rule: each week one product is discounted by 20 percent on Wednesdays. A promotion discount must never exceed 20 percent. Promotions are announced on the notice board the week before."},
+ {"id": "H03", "title": "Student discount", "text": "Students with a valid student card receive 10 percent off hot drinks. The student discount cannot be combined with a weekly promotion; the larger discount applies."},
+ {"id": "H04", "title": "Unsold food", "text": "Sandwiches and lunch meals that are unsold at closing time are recorded as waste and offered to the campus food-sharing fridge the same evening. They are never sold the next day."},
+ {"id": "H05", "title": "Milk alternatives", "text": "Oat and soy milk are available for every coffee drink at no extra charge."},
+ {"id": "H06", "title": "Allergen information", "text": "An allergen list for every product is kept at the till. Staff must not guess: if a product is not on the list, ask the supervisor."},
+ {"id": "H07", "title": "Reusable cups", "text": "Customers who bring a reusable cup receive a reduction of 0.20 euros on any hot drink. Staff rinse the cup with hot water before filling it."},
+ {"id": "H08", "title": "Card payments", "text": "Card and phone payments are accepted for any amount. Cash is accepted at the main counter only."}
+]
