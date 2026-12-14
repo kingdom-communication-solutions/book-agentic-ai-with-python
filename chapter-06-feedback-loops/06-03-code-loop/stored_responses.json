@@ -1,0 +1,32 @@
+[
+ {
+  "instructions": "Write a simple, readable Python function satisfying the supplied requirements.",
+  "input": "Write average_reading(values) for lists of finite int or float readings (excluding bool) and None. Ignore None; return None if no readings remain. Otherwise return the arithmetic mean, including negative values and zero. Assume ordinary magnitudes with representable sums. Return only the Python function, without Markdown fences.",
+  "output_items": [
+   {
+    "type": "message",
+    "text": "def average_reading(values):\n    return sum(values) / len(values)"
+   }
+  ]
+ },
+ {
+  "instructions": "Write a simple, readable Python function satisfying the supplied requirements.",
+  "input": "Requirements: Write average_reading(values) for lists of finite int or float readings (excluding bool) and None. Ignore None; return None if no readings remain. Otherwise return the arithmetic mean, including negative values and zero. Assume ordinary magnitudes with representable sums. Return only the Python function, without Markdown fences. Current code: def average_reading(values): return sum(values) / len(values) Failed tests: [{\"input\": [18, null, 22], \"expected\": 20.0, \"error\": \"TypeError: unsupported operand type(s) for +: 'int' and 'NoneType'\", \"passed\": false}, {\"input\": [], \"expected\": null, \"error\": \"ZeroDivisionError: division by zero\", \"passed\": false}, {\"input\": [null], \"expected\": null, \"error\": \"TypeError: unsupported operand type(s) for +: 'int' and 'NoneType'\", \"passed\": false}] Fix failures and preserve all requirements.",
+  "output_items": [
+   {
+    "type": "message",
+    "text": "def average_reading(values):\n    readings = [v for v in values if v is not None]\n    return sum(readings) / len(readings)"
+   }
+  ]
+ },
+ {
+  "instructions": "Write a simple, readable Python function satisfying the supplied requirements.",
+  "input": "Requirements: Write average_reading(values) for lists of finite int or float readings (excluding bool) and None. Ignore None; return None if no readings remain. Otherwise return the arithmetic mean, including negative values and zero. Assume ordinary magnitudes with representable sums. Return only the Python function, without Markdown fences. Current code: def average_reading(values): readings = [v for v in values if v is not None] return sum(readings) / len(readings) Failed tests: [{\"input\": [], \"expected\": null, \"error\": \"ZeroDivisionError: division by zero\", \"passed\": false}, {\"input\": [null], \"expected\": null, \"error\": \"ZeroDivisionError: division by zero\", \"passed\": false}] Fix failures and preserve all requirements.",
+  "output_items": [
+   {
+    "type": "message",
+    "text": "def average_reading(values):\n    readings = [v for v in values if v is not None]\n    if not readings:\n        return None\n    return sum(readings) / len(readings)"
+   }
+  ]
+ }
+]

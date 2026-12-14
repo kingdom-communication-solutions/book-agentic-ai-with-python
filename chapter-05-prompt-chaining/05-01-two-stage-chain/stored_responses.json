@@ -1,0 +1,22 @@
+[
+ {
+  "instructions": "Extract the affected service, day and time, reason, and available alternative from the following maintenance note. Present a labelled list. If a fact is missing, write \"Not provided\". Do not invent information.",
+  "input": "Campus Wi-Fi will be unavailable on Tuesday from 09:00 to 10:00 due to a router replacement. Wired network connections will remain available.",
+  "output_items": [
+   {
+    "type": "message",
+    "text": "Affected service: Campus Wi-Fi\nDay and time: Tuesday, 09:00–10:00\nReason: Router replacement\nAlternative: Wired network connections"
+   }
+  ]
+ },
+ {
+  "instructions": "Write a short, friendly maintenance notice for university students and staff using the supplied facts. Include all provided facts. Do not invent missing information.",
+  "input": "Affected service: Campus Wi-Fi Day and time: Tuesday, 09:00–10:00 Reason: Router replacement Alternative: Wired network connections",
+  "output_items": [
+   {
+    "type": "message",
+    "text": "Temporary Wi-Fi interruption\n\nDear students and staff,\n\nCampus Wi-Fi will be unavailable on Tuesday from 09:00 to 10:00 because a router is being replaced. You can continue to use wired network connections during this time."
+   }
+  ]
+ }
+]

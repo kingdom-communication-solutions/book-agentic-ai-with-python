@@ -1,0 +1,12 @@
+[
+ {
+  "instructions": "Revise the announcement using only the supplied facts and feedback. Keep the correct details. Return only the announcement.",
+  "input": "Facts: Reading workshop: Saturday, 10:00, in the library. Current draft: Join our reading workshop this Saturday in the library. Feedback: The starting time is missing. Include 10:00.",
+  "output_items": [
+   {
+    "type": "message",
+    "text": "Join our reading workshop this Saturday at 10:00 in the library."
+   }
+  ]
+ }
+]

@@ -1,6 +1,6 @@
 # Activities in this package
 
-Package version 0.7.1 (teaching edition, Chapters 1–4).
+Package version 0.8.0 (teaching edition, Chapters 1–7).
 
 ## Chapter 1 — Foundations of Agentic AI and Prompting with Python
 
@@ -35,4 +35,22 @@ Package version 0.7.1 (teaching edition, Chapters 1–4).
 - **4.4** — [ReAct agent with retrieval](chapter-04-react-tools-rag/04-04-cafe-agent/04-04-cafe-agent.ipynb)
 - **4.5** — [Project: city visit](chapter-04-react-tools-rag/04-05-city-visit/city-visit.ipynb) · [worked solution](chapter-04-react-tools-rag/04-05-city-visit-walkthrough/city-visit-walkthrough.ipynb)
 
-Activities for Chapters 5–7 of the teaching edition will be added chapter by chapter.
+## Chapter 5 — Prompt Chaining
+
+- **5.1** — [Two connected requests](chapter-05-prompt-chaining/05-01-two-stage-chain/05-01-two-stage-chain.ipynb)
+- **5.3** — [Structured outputs and gate checks](chapter-05-prompt-chaining/05-03-interview-chain/05-03-interview-chain.ipynb)
+- **5.4** — [Project: returns assistant](chapter-05-prompt-chaining/05-04-returns-assistant/returns-assistant.ipynb) · [worked solution](chapter-05-prompt-chaining/05-04-returns-walkthrough/returns-walkthrough.ipynb)
+
+## Chapter 6 — LLM Feedback Loops
+
+- **6.1** — [One feedback-driven revision](chapter-06-feedback-loops/06-01-revision/06-01-revision.ipynb)
+- **6.2** — [Review, approve, revise](chapter-06-feedback-loops/06-02-feedback/06-02-feedback.ipynb)
+- **6.3** — [A bounded code-correction loop](chapter-06-feedback-loops/06-03-code-loop/06-03-code-loop.ipynb)
+- **6.4** — [Project: classification report](chapter-06-feedback-loops/06-04-classification-report/classification-report.ipynb)
+- **6.4.4** — [Worked solution](chapter-06-feedback-loops/06-04-classification-walkthrough/classification-walkthrough.ipynb)
+
+## Chapter 7 — Integrating Agentic AI Techniques
+
+- **7.2** — [The café staff briefing](chapter-07-integrating-techniques/07-02-cafe-briefing/cafe-briefing.ipynb)
+- **7.3** — [Evaluating and deploying responsibly](chapter-07-integrating-techniques/07-03-evaluation/07-03-evaluation.ipynb)
+- **7.4** — [Final project starter](chapter-07-integrating-techniques/07-04-final-project/project.ipynb)

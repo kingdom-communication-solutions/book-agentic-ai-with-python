@@ -1,6 +1,7 @@
-# Chapters 1-4. pandas and Matplotlib are used from Chapter 3 (data and charts). Later chapters add their own requirements.
+# Chapters 1-7. Pydantic validates structured results from Chapter 5. pandas and Matplotlib are used from Chapter 3 (data and charts).
 ipykernel>=6
 openai>=1.66
 python-dotenv>=1
 pandas>=2
 matplotlib>=3.7
+pydantic>=2,<3

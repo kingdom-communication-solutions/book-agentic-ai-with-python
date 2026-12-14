@@ -1,8 +1,8 @@
 # Agentic AI with Python — learner companion
 
-Version **0.7.1** — teaching edition, Chapters 1–4. This package holds the notebooks and scripts for the book *Agentic AI with Python*, the course and the video series. `CONTENTS.md` lists each activity and its notebook. No API keys, solutions or instructor material are included.
+Version **0.8.0** — teaching edition, Chapters 1–7. This package holds the notebooks and scripts for the book *Agentic AI with Python*, the course and the video series. `CONTENTS.md` lists each activity and its notebook. No API keys, solutions or instructor material are included.
 
-Chapters 1–4 are complete in this release; later chapters are added in later releases. Materials for the November 2026 edition of the book remain available in release `v0.3.20-preview`.
+Chapters 1–7 are complete in this release: the whole teaching edition. Materials for the November 2026 edition of the book remain available in release `v0.3.20-preview`.
 
 ## Start here (Section 1.1)
 
@@ -29,6 +29,6 @@ py -m venv .venv
 
 ## Offline and live mode (Sections 1.1.3 and 1.5.2)
 
-Every Chapter 1–4 activity runs offline: no account, no API key, no cost. Notebooks that talk to a model start with `MODE = "offline"`; their `client` is a stand-in that returns stored example responses for the requests shown in the book. Stored responses are written in advance and are not evidence of how a model behaves.
+Every Chapter 1–7 activity runs offline: no account, no API key, no cost. Notebooks that talk to a model start with `MODE = "offline"`; their `client` is a stand-in that returns stored example responses for the requests shown in the book. Stored responses are written in advance and are not evidence of how a model behaves.
 
 For live requests, copy `.env.example` to `.env` in this folder, enter your own OpenAI API key and a model ID, and set `MODE = "live"` in the notebook's setup cell. Live requests may cost money. Never put a key in a notebook, a screenshot or a repository; `.gitignore` already excludes `.env`.
