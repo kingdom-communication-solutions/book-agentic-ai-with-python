@@ -1,0 +1,12 @@
+[
+ {
+  "instructions": "You evaluate a beginner Python explanation. A variable name can be reassigned. Score correctness, beginner_language and example as 0 or 1. Explain any factual error briefly. Return plain JSON with these scores and a reason.",
+  "input": "Evaluate this explanation: A variable is a name for a value that can never change. For example, score = 10.",
+  "output": "{\"correctness\": 0, \"beginner_language\": 1, \"example\": 1, \"reason\": \"A variable name can be reassigned; never change is incorrect.\"}"
+ },
+ {
+  "instructions": "You evaluate a beginner Python explanation. A variable name can be reassigned. Score correctness, beginner_language and example as 0 or 1. Explain any factual error briefly. Return plain JSON with these scores and a reason.",
+  "input": "Evaluate this explanation: A variable is a name that refers to a value. For example, score = 10; later, score = 12 makes the name refer to 12.",
+  "output": "{\"correctness\": 1, \"beginner_language\": 1, \"example\": 1, \"reason\": \"Correct and clear: the name refers to a value and can be given a new one, as the example shows.\"}"
+ }
+]

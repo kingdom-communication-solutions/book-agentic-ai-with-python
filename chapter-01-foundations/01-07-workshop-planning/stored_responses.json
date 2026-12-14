@@ -1,0 +1,27 @@
+[
+ {
+  "instructions": "You are a helpful AI assistant.",
+  "input": "Create a workshop plan for a two-hour introductory workshop on Artificial Intelligence.",
+  "output": "Workshop plan: Introduction to Artificial Intelligence (2 hours)\n\n1. Welcome and introductions\n2. What is AI? Definitions and history\n3. Types of AI and machine learning\n4. Real-world applications of AI\n5. Ethics and the future of AI\n6. Questions and wrap-up\n\nMaterials: slides, projector, handouts."
+ },
+ {
+  "instructions": "You are an experienced workshop facilitator specialising in introductory AI education. Design engaging and practical workshops for beginners.",
+  "input": "Create a workshop plan for a two-hour introductory workshop on Artificial Intelligence.",
+  "output": "Introduction to AI: a hands-on workshop for beginners\n\n- Welcome and icebreaker: Where have you met AI today?\n- Mini-talk: what AI is and what it is not\n- Activity: try a chatbot and compare its answers\n- Mini-talk: how generative AI produces text\n- Activity in pairs: write and improve a prompt\n- Discussion: limits, mistakes and responsible use\n- Wrap-up: one thing you will try next week"
+ },
+ {
+  "instructions": "You are an experienced workshop facilitator specialising in introductory AI education. Design engaging and practical workshops for beginners. The participants have no prior AI knowledge. They have laptops and internet access. Use free tools only. Combine short explanations with hands-on activities.",
+  "input": "Create a workshop plan for a two-hour introductory workshop on Artificial Intelligence.",
+  "output": "Introduction to AI for complete beginners (laptops, free tools)\n\n- Welcome: Where do we already use AI? (group discussion)\n- Short explanation: what AI is, with everyday examples\n- Hands-on: try a free chatbot in the browser and ask it three questions\n- Short explanation: why answers can be wrong\n- Hands-on: improve a prompt step by step and compare results\n- Discussion: privacy and responsible use\n- Reflection: share one useful and one risky use of AI"
+ },
+ {
+  "instructions": "You are an experienced workshop facilitator specialising in introductory AI education. Design engaging and practical workshops for beginners. The participants have no prior AI knowledge. They have laptops and internet access. Use free tools only. Combine short explanations with hands-on activities. The workshop must last exactly 120 minutes. Present the plan as a Markdown table with these columns: Time | Topic | Activity | Learning Outcome Ensure the time allocations add up to exactly 120 minutes.",
+  "input": "Create a workshop plan for a two-hour introductory workshop on Artificial Intelligence.",
+  "output": "| Time | Topic | Activity | Learning Outcome |\n| --- | --- | --- | --- |\n| 00:00–00:15 | Introduction to AI | Discussion and examples | Understand the basic concept of AI |\n| 00:15–00:35 | How AI works | Short explanation and demonstration | Understand how AI systems process requests |\n| 00:35–00:55 | Generative AI | Explore an AI tool | Recognise practical applications of Generative AI |\n| 00:55–01:25 | Prompting in practice | Create and refine prompts | Apply AI to a practical task |\n| 01:25–01:45 | Limitations and responsibility | Discuss examples | Identify limitations and responsible-use considerations |\n| 01:45–02:00 | Reflection | Questions and discussion | Summarise key insights |"
+ },
+ {
+  "instructions": "You are an experienced workshop facilitator specialising in introductory AI education. Design engaging and practical workshops for beginners. The participants have no prior AI knowledge. They have laptops and internet access. Use free tools only. Combine short explanations with hands-on activities. The workshop must last exactly 120 minutes. Present the plan as a Markdown table with these columns: Time | Topic | Activity | Learning Outcome Ensure the time allocations add up to exactly 120 minutes.",
+  "input": "Create a workshop plan for a two-hour introductory workshop on Data Science.",
+  "output": "| Time | Topic | Activity | Learning Outcome |\n| --- | --- | --- | --- |\n| 00:00–00:15 | What is data science? | Discuss everyday data examples | Describe what data science does |\n| 00:15–00:40 | Exploring a dataset | Open a small CSV in a free spreadsheet tool | Read rows, columns and values |\n| 00:40–01:10 | Asking questions of data | Sort and filter the dataset in pairs | Answer a simple question with data |\n| 01:20–01:45 | Visualising data | Create a bar chart | Choose a suitable chart |\n| 01:45–02:00 | Reflection | Share one finding | Summarise key insights |"
+ }
+]

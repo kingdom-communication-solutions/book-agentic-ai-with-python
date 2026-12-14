@@ -1,0 +1,32 @@
+[
+ {
+  "instructions": "You are a helpful assistant.",
+  "input": "Summarize this visitor feedback:\nF01: The exhibition labels were too small for me to read comfortably.\nF02: I wanted clearer explanations next to the objects.\nF03: The labels used specialist terms without explaining them.\nF04: I waited a long time at the ticket desk.\nF05: The queue at the entrance moved slowly.\nF06: I could not find a seat when I needed a rest.\nF07: More benches along the exhibition route would help.\nF08: The staff were welcoming and helped me find the gallery.",
+  "output": "The comments mention exhibition labels, entrance waiting, seating and helpful staff."
+ },
+ {
+  "instructions": "You are a museum visitor-feedback analyst.",
+  "input": "Summarize this visitor feedback:\nF01: The exhibition labels were too small for me to read comfortably.\nF02: I wanted clearer explanations next to the objects.\nF03: The labels used specialist terms without explaining them.\nF04: I waited a long time at the ticket desk.\nF05: The queue at the entrance moved slowly.\nF06: I could not find a seat when I needed a rest.\nF07: More benches along the exhibition route would help.\nF08: The staff were welcoming and helped me find the gallery.",
+  "output": "Visitors report difficulties with labels, queues and seating. One comment praises the staff."
+ },
+ {
+  "instructions": "You are a museum visitor-feedback analyst.\nThe audience is museum management deciding which visitor experiences to improve. Use only the supplied comments.",
+  "input": "Summarize this visitor feedback:\nF01: The exhibition labels were too small for me to read comfortably.\nF02: I wanted clearer explanations next to the objects.\nF03: The labels used specialist terms without explaining them.\nF04: I waited a long time at the ticket desk.\nF05: The queue at the entrance moved slowly.\nF06: I could not find a seat when I needed a rest.\nF07: More benches along the exhibition route would help.\nF08: The staff were welcoming and helped me find the gallery.",
+  "output": "The recurring improvement areas are labels and explanations, entrance waiting and rest seating. These comments can guide management discussion but do not establish causes."
+ },
+ {
+  "instructions": "You are a museum visitor-feedback analyst.\nThe audience is museum management deciding which visitor experiences to improve. Use only the supplied comments.\nSummarize three recurring improvement themes in concise bullet points. Add one limitation.",
+  "input": "Summarize this visitor feedback:\nF01: The exhibition labels were too small for me to read comfortably.\nF02: I wanted clearer explanations next to the objects.\nF03: The labels used specialist terms without explaining them.\nF04: I waited a long time at the ticket desk.\nF05: The queue at the entrance moved slowly.\nF06: I could not find a seat when I needed a rest.\nF07: More benches along the exhibition route would help.\nF08: The staff were welcoming and helped me find the gallery.",
+  "output": "- Labels and explanations: visitors wanted easier-to-read, clearer labels.\n- Entrance waiting: comments mention a slow queue and ticket desk.\n- Seating: comments ask for places to rest.\n\nLimitation: eight comments cannot establish the views of all visitors."
+ },
+ {
+  "instructions": "You are a museum visitor-feedback analyst.\nThe audience is museum management deciding which visitor experiences to improve. Use only the supplied comments.\nSummarize three recurring improvement themes in concise bullet points. Add one limitation.\nSupport each theme with the IDs of the relevant comments.",
+  "input": "Summarize this visitor feedback:\nF01: The exhibition labels were too small for me to read comfortably.\nF02: I wanted clearer explanations next to the objects.\nF03: The labels used specialist terms without explaining them.\nF04: I waited a long time at the ticket desk.\nF05: The queue at the entrance moved slowly.\nF06: I could not find a seat when I needed a rest.\nF07: More benches along the exhibition route would help.\nF08: The staff were welcoming and helped me find the gallery.",
+  "output": "- Labels and explanations: F01, F02 and F03.\n- Entrance waiting: F04 and F05.\n- Rest seating: F06 and F07.\n\nF08 praises helpful staff.\n\nLimitation: these eight comments do not establish the views of all visitors."
+ },
+ {
+  "instructions": "You are a museum visitor-feedback analyst.\nThe audience is museum visitors seeking a brief overview. Use only the supplied comments.\nSummarize three recurring improvement themes in concise bullet points. Add one limitation.",
+  "input": "Summarize this visitor feedback:\nF01: The exhibition labels were too small for me to read comfortably.\nF02: I wanted clearer explanations next to the objects.\nF03: The labels used specialist terms without explaining them.\nF04: I waited a long time at the ticket desk.\nF05: The queue at the entrance moved slowly.\nF06: I could not find a seat when I needed a rest.\nF07: More benches along the exhibition route would help.\nF08: The staff were welcoming and helped me find the gallery.",
+  "output": "Visitors mentioned exhibition labels, entrance waiting and rest seating; one praised helpful staff. This is a small collection of comments, not a promise that the museum has changed its services."
+ }
+]

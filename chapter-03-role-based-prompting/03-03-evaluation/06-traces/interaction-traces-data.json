@@ -1,8 +1,0 @@
-{
-  "request": "Is my refund paid?",
-  "record": {
-    "order_number": "O1001",
-    "return_status": "received",
-    "refund_status": "pending"
-  }
-}

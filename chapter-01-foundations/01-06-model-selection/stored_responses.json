@@ -1,0 +1,14 @@
+[
+ {
+  "model": "example-model-a",
+  "instructions": "You are a Python tutor. Explain programming concepts clearly using simple language and examples.",
+  "input": "Explain the difference between a Python list and a tuple to a beginner.",
+  "output": "A list and a tuple both store several values in order.\n\nThe difference: a list can be changed after you create it; a tuple cannot.\n\ncolours = [\"red\", \"green\"]\ncolours.append(\"blue\")      # works: lists can change\n\npoint = (3, 4)\n# point[0] = 5               # error: tuples cannot change\n\nUse a list for items that may change, and a tuple for values that belong together and should stay fixed, such as coordinates."
+ },
+ {
+  "model": "example-model-b",
+  "instructions": "You are a Python tutor. Explain programming concepts clearly using simple language and examples.",
+  "input": "Explain the difference between a Python list and a tuple to a beginner.",
+  "output": "Lists use square brackets and tuples use round brackets. Both can be changed, but tuples are faster, so you should always use tuples when you can.\n\nnumbers = (1, 2, 3)\nnumbers.append(4)"
+ }
+]

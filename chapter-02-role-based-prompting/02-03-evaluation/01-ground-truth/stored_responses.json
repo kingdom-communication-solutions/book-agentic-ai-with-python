@@ -1,0 +1,7 @@
+[
+ {
+  "instructions": "You are a sales analyst. Use only the supplied sales amounts. Return only the integer total, without currency symbols or explanation.",
+  "input": "What is the total of these sales in euros? [12, 18, 25, 10, 35]",
+  "output": "120"
+ }
+]

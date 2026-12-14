@@ -1,12 +1,4 @@
-jupyterlab>=4
+# Chapters 1 and 2 need only these three libraries. Later chapters add their own requirements.
 ipykernel>=6
 openai>=1.66
 python-dotenv>=1
-pandas>=2.2,<3
-matplotlib>=3.8,<4
-
-# Compatible compressed-response decoding for the OpenAI HTTP client.
-Brotli>=1.2,<2
-
-# Section 6.3 uses the Pydantic 2 validation interface.
-pydantic>=2,<3

@@ -1,34 +1,24 @@
-# Developed learning activities
+# Activities in this package
 
-- **1.3** — [Check Your Readiness](chapter-01-getting-started/01-03-readiness/01-03-readiness.ipynb)
-- **2.3** — [Trace a Python Request](chapter-02-prompting/02-03-openai-and-python/02-03-openai-and-python.ipynb)
-- **2.4** — [Compare Responses](chapter-02-prompting/02-04-model-selection/02-04-model-selection.ipynb)
-- **2.5** — [Hands-On Exercise: Build a Workshop Planning Assistant](chapter-02-prompting/02-05-workshop-planning/02-05-workshop-planning.ipynb)
-- **2.5 transfer** — [Adapt the Workshop Planning Assistant](chapter-02-prompting/02-05-workshop-transfer/02-05-workshop-transfer.ipynb)
-- **3.2** — [Construct the museum prompt](chapter-03-role-based-prompting/03-02-museum-assistant/03-02-museum-assistant.ipynb)
-- **3.3 experiment 1** — [Ground-Truth Evaluation](chapter-03-role-based-prompting/03-03-evaluation/01-ground-truth/03-03-01-ground-truth.ipynb)
-- **3.3 experiment 2** — [LLM-as-a-Judge](chapter-03-role-based-prompting/03-03-evaluation/02-llm-as-a-judge/03-03-02-llm-as-a-judge.ipynb)
-- **3.3 experiment 3** — [Consistency and Persona Adherence](chapter-03-role-based-prompting/03-03-evaluation/03-persona-adherence/03-03-03-persona-adherence.ipynb)
-- **3.3 experiment 4** — [Robustness Testing](chapter-03-role-based-prompting/03-03-evaluation/04-robustness/03-03-04-robustness.ipynb)
-- **3.3 experiment 5** — [Simple Metrics](chapter-03-role-based-prompting/03-03-evaluation/05-simple-metrics/03-03-05-simple-metrics.ipynb)
-- **3.3 experiment 6** — [Traces](chapter-03-role-based-prompting/03-03-evaluation/06-traces/03-03-06-traces.ipynb)
-- **4.2** — [Comparing Basic and Zero-Shot CoT Prompts](chapter-04-chain-of-thought/04-02-zero-shot-cot/04-02-zero-shot-cot.ipynb)
-- **4.3** — [Comparing Zero-Shot and Few-Shot CoT Prompts](chapter-04-chain-of-thought/04-03-few-shot-cot/04-03-few-shot-cot.ipynb)
-- **3.4** — [Email Safety Assistant](chapter-03-role-based-prompting/03-04-email-safety/email-safety.ipynb)
-- **3.4 worked example** — [Worked Email Safety Example](chapter-03-role-based-prompting/03-04-email-safety-walkthrough/email-safety-walkthrough.ipynb)
-- **4.4** — [Campus Café Detective — Analysing Sales with CoT](chapter-04-chain-of-thought/04-04-cafe-cot-project/cafe-cot-project.ipynb)
-- **4.4 worked example** — [Campus Café Detective — Worked Example & Discussion](chapter-04-chain-of-thought/04-04-cafe-cot-walkthrough/cafe-cot-walkthrough.ipynb)
-- **5.2** — [Café Tools and One OpenAI Tool Interaction](chapter-05-react-prompting/05-02-cafe-tools/cafe-tools.ipynb)
-- **5.3** — [Building and Refining a Café ReAct Agent](chapter-05-react-prompting/05-03-cafe-react-agent/cafe-react-agent.ipynb)
-- **5.4** — [Project — Plan a One-Day City Visit](chapter-05-react-prompting/05-04-city-visit/city-visit.ipynb)
-- **5.4 worked example** — [Worked Example — Plan a One-Day City Visit](chapter-05-react-prompting/05-04-city-visit-walkthrough/city-visit-walkthrough.ipynb)
-- **6.2** — [Building a Prompt Chain — IT Maintenance Notice](chapter-06-prompt-chaining/06-02-it-notice-chain/it-notice-chain.ipynb)
-- **6.3** — [Structured Outputs and Gate Checks — IT Notice Chain](chapter-06-prompt-chaining/06-03-structured-it-notice/structured-it-notice.ipynb)
-- **6.4** — [Online Shop Returns Assistant](chapter-06-prompt-chaining/06-04-returns-assistant/returns-assistant.ipynb)
-- **6.4 worked cases** — [Worked Cases — Online Shop Returns Assistant](chapter-06-prompt-chaining/06-04-returns-walkthrough/returns-walkthrough.ipynb)
-- **7.1** — [Revise a Library Announcement](chapter-07-llm-feedback-loops/07-01-feedback-introduction/feedback-introduction.ipynb)
-- **7.2** — [Generate and Check Feedback](chapter-07-llm-feedback-loops/07-02-feedback-sources/feedback-sources.ipynb)
-- **7.3** — [Test and Revise a Python Function](chapter-07-llm-feedback-loops/07-03-code-feedback-loop/code-feedback-loop.ipynb)
-- **7.4** — [Improve a Cancer Classification Report with Feedback](chapter-07-llm-feedback-loops/07-04-classification-report/classification-report.ipynb)
-- **7.4 worked example** — [Worked Example — Cancer Classification Report](chapter-07-llm-feedback-loops/07-04-classification-walkthrough/classification-report-walkthrough.ipynb)
-Only the activities listed above are included in this local preview. Learner-facing worked examples are identified separately; private instructor guidance is excluded. Default execution uses labelled supplied responses or local checks. See each notebook before enabling optional live requests.
+Package version 0.5.0 (teaching edition, Chapters 1–2).
+
+## Chapter 1 — Foundations of Agentic AI and Prompting with Python
+
+- **1.2** — [Check Your Readiness](chapter-01-foundations/01-02-readiness/01-02-readiness.ipynb)
+- **1.5** — [Connecting Python to a Language Model](chapter-01-foundations/01-05-python-and-model/01-05-python-and-model.ipynb)
+- **1.6** — [Model Selection: Compare Responses](chapter-01-foundations/01-06-model-selection/01-06-model-selection.ipynb)
+- **1.7** — [Project: Workshop Planning Assistant](chapter-01-foundations/01-07-workshop-planning/01-07-workshop-planning.ipynb)
+- **Course practice** — [Data privacy workshop](chapter-01-foundations/course-practice/data-privacy-workshop.ipynb) (applies Section 1.7 to a new brief; not part of the book)
+
+## Chapter 2 — Role-Based Prompting
+
+- **2.2** — [Build the museum feedback assistant](chapter-02-role-based-prompting/02-02-museum-assistant/02-02-museum-assistant.ipynb)
+- **2.3.2** — [Ground-Truth Evaluation](chapter-02-role-based-prompting/02-03-evaluation/01-ground-truth/01-ground-truth.ipynb)
+- **2.3.3** — [LLM-as-a-Judge](chapter-02-role-based-prompting/02-03-evaluation/02-llm-as-a-judge/02-llm-as-a-judge.ipynb)
+- **2.3.4** — [Consistency and Persona Adherence](chapter-02-role-based-prompting/02-03-evaluation/03-persona-adherence/03-persona-adherence.ipynb)
+- **2.3.5** — [Robustness Testing](chapter-02-role-based-prompting/02-03-evaluation/04-robustness/04-robustness.ipynb)
+- **2.3.6** — [Simple Metrics](chapter-02-role-based-prompting/02-03-evaluation/05-simple-metrics/05-simple-metrics.ipynb)
+- **2.3.7** — [Traces](chapter-02-role-based-prompting/02-03-evaluation/06-traces/06-traces.ipynb)
+- **2.4** — [Project: email safety assistant](chapter-02-role-based-prompting/02-04-email-safety/email-safety.ipynb) · [worked solution](chapter-02-role-based-prompting/02-04-email-safety-walkthrough/email-safety-walkthrough.ipynb)
+
+Activities for Chapters 3–7 of the teaching edition will be added chapter by chapter.

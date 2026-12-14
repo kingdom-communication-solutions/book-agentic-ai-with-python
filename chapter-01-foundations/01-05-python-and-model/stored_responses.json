@@ -1,0 +1,22 @@
+[
+ {
+  "instructions": null,
+  "input": "Explain what an AI agent is in a few sentences.",
+  "output": "An AI agent is a software system that works towards a goal. It reads the situation, decides on a next step, uses tools such as a database or a search function to act, and checks the result before deciding what to do next. For example, a support agent might look up an order before answering a customer."
+ },
+ {
+  "instructions": "You are an AI teaching assistant. Explain technical concepts in simple language and use practical examples.",
+  "input": "Explain what an AI agent is.",
+  "output": "Think of an AI agent as a helpful assistant that can act, not just talk.\n\nYou give it a goal, such as \"find out why my refund is late\". It then decides on steps: look up the order, check whether the return arrived, and explain the result.\n\nExample: a travel agent app could check train times, compare prices and suggest the best connection for you."
+ },
+ {
+  "instructions": "You are a friendly Python tutor. Explain programming concepts using simple language and practical examples.",
+  "input": "What is a variable in Python?",
+  "output": "A variable is a name that stores a value so you can use it later.\n\nage = 25\nprint(age)   # shows 25\n\nHere, the name age refers to the value 25. If you write age = 26, the same name now refers to a new value."
+ },
+ {
+  "instructions": "You are a friendly Python tutor. Explain programming concepts using simple language and practical examples.",
+  "input": "Explain what a Python list is to a beginner. Provide a simple Python example.",
+  "output": "A list stores several values in order, inside square brackets.\n\nfruits = [\"apple\", \"banana\", \"orange\"]\nprint(fruits[0])   # shows apple\n\nPositions start at 0, so fruits[0] is the first item. You can add an item with fruits.append(\"mango\")."
+ }
+]

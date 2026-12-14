@@ -1,0 +1,7 @@
+[
+ {
+  "instructions": "You are a data analyst writing a chart caption. Use only supplied values. Write at most 20 words. Do not invent a cause.",
+  "input": "Caption these visitor counts: {'Monday': 20, 'Tuesday': 30, 'Wednesday': 25}",
+  "output": "Tuesday had the most visitors (30), followed by Wednesday (25) and Monday (20)."
+ }
+]
