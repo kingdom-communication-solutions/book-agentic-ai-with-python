@@ -127,7 +127,7 @@ FUNCTIONS = {"get_attractions": get_attractions,
              "search_city_guide": search_city_guide}
 
 
-def run_agent(question, instructions, tools, max_steps=10):
+def run_agent(question, instructions, tools, max_steps=12):
     messages = [{"role": "user", "content": question}]
     for step in range(1, max_steps + 1):
         response = client.responses.create(
@@ -179,6 +179,9 @@ weather and the walking time between consecutive attractions.
 Use only returned records and cited guide passages (source IDs).
 Do not invent prices, times or rules. If a feasible plan cannot be
 established, say what is missing.
+Look up only the attractions you are considering, and search the guide
+once for each attraction you choose. Stop and answer as soon as you
+can propose and justify a plan.
 Give for each stop: ID, name, arrival and departure time, admission;
 for each walk: minutes; then the total admission and how the plan
 meets each requirement."""
@@ -190,7 +193,7 @@ visitor_request = (
     "Please check opening hours and the weather before suggesting a plan."
 )
 
-plan = run_agent(visitor_request, city_instructions, city_tools, max_steps=12)
+plan = run_agent(visitor_request, city_instructions, city_tools, max_steps=16)
 print(plan)
 
 def to_minutes(hhmm):

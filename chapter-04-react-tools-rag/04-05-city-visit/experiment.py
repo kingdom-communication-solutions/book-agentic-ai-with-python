@@ -127,7 +127,7 @@ FUNCTIONS = {"get_attractions": get_attractions,
              "search_city_guide": search_city_guide}
 
 
-def run_agent(question, instructions, tools, max_steps=10):
+def run_agent(question, instructions, tools, max_steps=12):
     messages = [{"role": "user", "content": question}]
     for step in range(1, max_steps + 1):
         response = client.responses.create(
@@ -179,7 +179,7 @@ visitor_request = (
 )
 
 if MODE == "live":
-    plan = run_agent(visitor_request, city_instructions, city_tools, max_steps=12)
+    plan = run_agent(visitor_request, city_instructions, city_tools, max_steps=16)
     print(plan)
 else:
     print("Offline: write your own plan from the tool results and label it as written by you.")

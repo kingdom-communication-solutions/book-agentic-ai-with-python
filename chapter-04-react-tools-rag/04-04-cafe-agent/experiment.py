@@ -144,7 +144,7 @@ FUNCTIONS = {"get_sales": get_sales, "get_events": get_events,
              "search_handbook": search_handbook}
 
 
-def run_agent(question, instructions, tools, max_steps=10):
+def run_agent(question, instructions, tools, max_steps=12):
     messages = [{"role": "user", "content": question}]
     for step in range(1, max_steps + 1):
         response = client.responses.create(
