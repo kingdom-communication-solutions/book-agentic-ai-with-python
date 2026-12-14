@@ -70,7 +70,10 @@ museum_facts = "Guided museum tour: Sunday, 14:00, in the entrance hall."
 museum_draft = "Join our guided museum tour this Sunday at 14:00."
 museum_feedback = "TODO: write specific feedback."
 if MODE == "live":
-    print(get_completion(instructions, f"Facts: {museum_facts}\nCurrent draft: "
-                         f"{museum_draft}\nFeedback: {museum_feedback}"))
+    if museum_feedback.startswith("TODO"):
+        print("Write your specific feedback before sending the exercise request.")
+    else:
+        print(get_completion(instructions, f"Facts: {museum_facts}\nCurrent draft: "
+                             f"{museum_draft}\nFeedback: {museum_feedback}"))
 else:
     print("Offline: write the revision you expect, then check it with Listing 6.2.")

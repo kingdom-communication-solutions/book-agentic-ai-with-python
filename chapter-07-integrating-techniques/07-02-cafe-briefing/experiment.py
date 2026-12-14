@@ -127,11 +127,18 @@ print(result["status"])
 for entry in result["history"]:
     print(entry["attempt"], entry["feedback"])
 
+from pydantic import ValidationError
+
 for entry in result["history"]:
     print(f"--- Draft {entry['attempt']} ---")
-    for item in json.loads(entry["raw"])["items"]:
-        print("-", item["text"], item["sources"])
-    for line in entry["feedback"]:
+    try:
+        draft = Briefing.model_validate_json(entry["raw"])
+    except ValidationError:
+        print("Rejected draft (raw):", entry["raw"])
+    else:
+        for item in draft.items:
+            print("-", item.text, item.sources)
+    for line in entry.get("feedback", []):
         print("FEEDBACK:", line)
 
 week = load_week("2026-01-26", "2026-02-01")
@@ -140,4 +147,4 @@ if MODE == "live":
     live = run_briefing(get_completion, week, passages, lambda b: None)
     print(live["status"])
     for entry in live["history"]:
-        print(entry["raw"], entry["feedback"])
+        print(entry["raw"], entry.get("feedback", []))

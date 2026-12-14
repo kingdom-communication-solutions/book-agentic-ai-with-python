@@ -66,6 +66,10 @@ from code_correction import run_loop
 result = run_loop(get_completion, test_cases, max_attempts=3)
 print(result["status"])
 for entry in result["history"]:
+    if "results" not in entry:
+        print(entry["attempt"], "not executed:", result["status"])
+        print(entry.get("code", "No code returned."))
+        continue
     passed = sum(r["passed"] for r in entry["results"])
     print(entry["attempt"], passed, "passed",
           "| regressions:", entry["regressions"])

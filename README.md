@@ -1,6 +1,6 @@
 # Agentic AI with Python — learner companion
 
-Version **0.8.0** — teaching edition, Chapters 1–7. This package holds the notebooks and scripts for the book *Agentic AI with Python*, the course and the video series. `CONTENTS.md` lists each activity and its notebook. No API keys, solutions or instructor material are included.
+Version **0.8.1** — teaching edition, Chapters 1–7. This package holds the notebooks and scripts for the book *Agentic AI with Python*, the course and the video series. `CONTENTS.md` lists each activity and its notebook. No API keys or private instructor/assignment solutions are included. The book’s learner-facing worked walkthroughs are included.
 
 Chapters 1–7 are complete in this release: the whole teaching edition. Materials for the November 2026 edition of the book remain available in release `v0.3.20-preview`.
 

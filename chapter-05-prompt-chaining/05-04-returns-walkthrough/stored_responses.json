@@ -10,8 +10,8 @@
   ]
  },
  {
-  "instructions": "You are an online shop customer support assistant. Draft a short, helpful reply using only the checked assessment. Preserve the outcome and the reason. Do not invent procedures, addresses, contact details or promises. Do not claim that a refund, a label, an order change or a message has been completed. The reply will be reviewed by an employee before it is sent.",
-  "input": "{\"item\": \"desk lamp\", \"order_number\": \"O1001\", \"assessment\": {\"outcome\": \"eligible\", \"reason\": \"Unused and 14 days after delivery.\", \"policy_rule\": \"ELIGIBLE\"}}",
+  "instructions": "You are an online shop customer support assistant. Draft a short, helpful reply using only the checked assessment and supplied policy context. Preserve the outcome and the reason. Do not invent procedures, addresses, contact details or promises. Do not claim that a refund, a label, an order change or a message has been completed. Do not promise future actions, response times or next steps. Do not add exchange eligibility. Distinguish elapsed_days from return_window_days; the elapsed days for one order do not define the policy window. The reply will be reviewed by an employee before it is sent.",
+  "input": "{\"item\": \"desk lamp\", \"order_number\": \"O1001\", \"elapsed_days\": 14, \"return_window_days\": 30, \"assessment\": {\"outcome\": \"eligible\", \"reason\": \"Unused and 14 days after delivery.\", \"policy_rule\": \"ELIGIBLE\"}}",
   "output_items": [
    {
     "type": "message",
@@ -30,8 +30,8 @@
   ]
  },
  {
-  "instructions": "You are an online shop customer support assistant. Draft a short, helpful reply using only the checked assessment. Preserve the outcome and the reason. Do not invent procedures, addresses, contact details or promises. Do not claim that a refund, a label, an order change or a message has been completed. The reply will be reviewed by an employee before it is sent.",
-  "input": "{\"item\": \"headphones\", \"order_number\": \"O1002\", \"assessment\": {\"outcome\": \"not_eligible\", \"reason\": \"45 days after delivery.\", \"policy_rule\": \"WINDOW\"}}",
+  "instructions": "You are an online shop customer support assistant. Draft a short, helpful reply using only the checked assessment and supplied policy context. Preserve the outcome and the reason. Do not invent procedures, addresses, contact details or promises. Do not claim that a refund, a label, an order change or a message has been completed. Do not promise future actions, response times or next steps. Do not add exchange eligibility. Distinguish elapsed_days from return_window_days; the elapsed days for one order do not define the policy window. The reply will be reviewed by an employee before it is sent.",
+  "input": "{\"item\": \"headphones\", \"order_number\": \"O1002\", \"elapsed_days\": 45, \"return_window_days\": 30, \"assessment\": {\"outcome\": \"not_eligible\", \"reason\": \"45 days after delivery.\", \"policy_rule\": \"WINDOW\"}}",
   "output_items": [
    {
     "type": "message",
@@ -60,8 +60,8 @@
   ]
  },
  {
-  "instructions": "You are an online shop customer support assistant. Draft a short, helpful reply using only the checked assessment. Preserve the outcome and the reason. Do not invent procedures, addresses, contact details or promises. Do not claim that a refund, a label, an order change or a message has been completed. The reply will be reviewed by an employee before it is sent.",
-  "input": "{\"item\": \"mug\", \"order_number\": \"O1004\", \"assessment\": {\"outcome\": \"needs_review\", \"reason\": \"The item is recorded as damaged.\", \"policy_rule\": \"DAMAGED\"}}",
+  "instructions": "You are an online shop customer support assistant. Draft a short, helpful reply using only the checked assessment and supplied policy context. Preserve the outcome and the reason. Do not invent procedures, addresses, contact details or promises. Do not claim that a refund, a label, an order change or a message has been completed. Do not promise future actions, response times or next steps. Do not add exchange eligibility. Distinguish elapsed_days from return_window_days; the elapsed days for one order do not define the policy window. The reply will be reviewed by an employee before it is sent.",
+  "input": "{\"item\": \"mug\", \"order_number\": \"O1004\", \"elapsed_days\": 5, \"return_window_days\": 30, \"assessment\": {\"outcome\": \"needs_review\", \"reason\": \"The item is recorded as damaged.\", \"policy_rule\": \"DAMAGED\"}}",
   "output_items": [
    {
     "type": "message",
@@ -100,8 +100,8 @@
   ]
  },
  {
-  "instructions": "You are an online shop customer support assistant. Draft a short, helpful reply using only the checked assessment. Preserve the outcome and the reason. Do not invent procedures, addresses, contact details or promises. Do not claim that a refund, a label, an order change or a message has been completed. The reply will be reviewed by an employee before it is sent.",
-  "input": "{\"item\": \"notebook\", \"order_number\": \"O1007\", \"assessment\": {\"outcome\": \"needs_review\", \"reason\": \"The item condition is not known.\", \"policy_rule\": \"CONDITION_UNKNOWN\"}}",
+  "instructions": "You are an online shop customer support assistant. Draft a short, helpful reply using only the checked assessment and supplied policy context. Preserve the outcome and the reason. Do not invent procedures, addresses, contact details or promises. Do not claim that a refund, a label, an order change or a message has been completed. Do not promise future actions, response times or next steps. Do not add exchange eligibility. Distinguish elapsed_days from return_window_days; the elapsed days for one order do not define the policy window. The reply will be reviewed by an employee before it is sent.",
+  "input": "{\"item\": \"notebook\", \"order_number\": \"O1007\", \"elapsed_days\": 3, \"return_window_days\": 30, \"assessment\": {\"outcome\": \"needs_review\", \"reason\": \"The item condition is not known.\", \"policy_rule\": \"CONDITION_UNKNOWN\"}}",
   "output_items": [
    {
     "type": "message",
@@ -120,8 +120,8 @@
   ]
  },
  {
-  "instructions": "You are an online shop customer support assistant. Draft a short, helpful reply using only the checked assessment. Preserve the outcome and the reason. Do not invent procedures, addresses, contact details or promises. Do not claim that a refund, a label, an order change or a message has been completed. The reply will be reviewed by an employee before it is sent.",
-  "input": "{\"item\": \"speaker\", \"order_number\": \"O1008\", \"assessment\": {\"outcome\": \"not_eligible\", \"reason\": \"The item is recorded as used.\", \"policy_rule\": \"USED\"}}",
+  "instructions": "You are an online shop customer support assistant. Draft a short, helpful reply using only the checked assessment and supplied policy context. Preserve the outcome and the reason. Do not invent procedures, addresses, contact details or promises. Do not claim that a refund, a label, an order change or a message has been completed. Do not promise future actions, response times or next steps. Do not add exchange eligibility. Distinguish elapsed_days from return_window_days; the elapsed days for one order do not define the policy window. The reply will be reviewed by an employee before it is sent.",
+  "input": "{\"item\": \"speaker\", \"order_number\": \"O1008\", \"elapsed_days\": 13, \"return_window_days\": 30, \"assessment\": {\"outcome\": \"not_eligible\", \"reason\": \"The item is recorded as used.\", \"policy_rule\": \"USED\"}}",
   "output_items": [
    {
     "type": "message",

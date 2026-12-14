@@ -1,6 +1,6 @@
 # Activities in this package
 
-Package version 0.8.0 (teaching edition, Chapters 1–7).
+Package version 0.8.1 (teaching edition, Chapters 1–7).
 
 ## Chapter 1 — Foundations of Agentic AI and Prompting with Python
 

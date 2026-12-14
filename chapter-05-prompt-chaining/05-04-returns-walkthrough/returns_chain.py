@@ -87,9 +87,16 @@ UNSUPPORTED_ACTIONS = ["refund has been processed", "refund has been issued", "w
 
 
 def check_draft(draft, assessment):
-    """Flag claimed actions that this assistant cannot perform. A phrase list is incomplete."""
-    found = [p for p in UNSUPPORTED_ACTIONS if p in draft.lower()]
-    return {"unsupported_actions": found, "needs_attention": bool(found)}
+    """Flag claimed actions, known promises and unsupported policy terms for human review."""
+    lowered = draft.lower()
+    found = [p for p in UNSUPPORTED_ACTIONS if p in lowered]
+    # These are review flags, not a proof that every other sentence is supported.
+    promises = [p for p in ("we will review", "get back to you", "please hold on",
+                           "we will need to look into") if p in lowered]
+    policy_terms = ["exchange"] if "exchange" in lowered else []
+    return {"unsupported_actions": found, "promise_flags": promises,
+            "policy_term_flags": policy_terms,
+            "needs_attention": bool(found or promises or policy_terms)}
 
 
 # Example extractions written for the book, so that Steps 3-4 can run offline without a model.

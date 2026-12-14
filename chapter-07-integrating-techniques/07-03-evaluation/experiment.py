@@ -80,7 +80,8 @@ capped = limited(get_completion, max_requests=2)
 
 one_request = limited(get_completion, max_requests=1)
 try:
-    run_briefing(one_request, facts, passages, stored_review, max_attempts=2)
+    evaluation = run_briefing(one_request, facts, passages, stored_review, max_attempts=2)
+    print(evaluation["status"])
 except RuntimeError as error:
     print("Stopped:", error)
 
